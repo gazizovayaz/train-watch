@@ -15,7 +15,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -27,8 +27,8 @@ jobs:
 
       - name: Check trains
         env:
-          DATE_FROM: "2026-11-01"
-          DATE_TO: "2026-11-30"
+          DATE_FROM: "2026-12-01"
+          DATE_TO: "2027-01-31"
           MIN_SEATS: "4"
           RUN_KIND: ${{ github.event_name }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
